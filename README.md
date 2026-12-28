@@ -5,7 +5,7 @@ Nama: Muhammad Dafan Arsenal Ramadhan
 kelas : 1B
 NIM : 260306074
 
-TUJUAN
+# TUJUAN
 Praktikum dan pengembangan program Analisis Bilangan pada Modul 2 (Relasi, Fungsi, Sistem Bilangan, dan Teori Bilangan) ini bertujuan untuk:
 ​1. Menganalisis Masalah Secara Terstruktur: Memahami permasalahan komputasional secara menyeluruh serta menentukan spesifikasi input (kumpulan bilangan bulat positif dalam bentuk list) dan output yang diperlukan secara jelas.
 ​2. Merancang Algoritma & Pseudocode: Menyusun alur penyelesaian masalah secara sistematis menggunakan pseudocode sebelum masuk ke tahap penulisan kode program.
