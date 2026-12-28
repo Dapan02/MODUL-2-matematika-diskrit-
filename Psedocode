@@ -1,0 +1,14 @@
+ALGORITMA Analisis Bilangan
+INPUT dasar - bilangan
+
+UNTUK setiap bilangan n dalam daftar - bilangan
+    Tentukan ganjil atau genap (n MOD 2)
+    Tentukan apakah n prima (cek pembagi 2 s.d akar n)
+    Konversi n ke heksadesimal (cek pembagian berulang 16)
+    Tampilkan hasil analisis n
+
+Hitung FPB dari seluruh bilangan (Euklidean iteratif)
+Hitung KPK dari seluruh bilangan (gunakan FPB)
+Tampilkan FPB dan KPK
+
+SELESAI
