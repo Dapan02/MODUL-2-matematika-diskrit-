@@ -40,7 +40,7 @@ def desimal_ke_hex(n):
 # 2. STRUKTUR PROGRAM UTAMA
 # ==========================================
 
-data =[260306005, 3, 11,2026, 22, 1, 2008 ]
+data =[260306074, 3, 11,2026, 10, 2, 2007 ]
 
 print("=" * 50)
 print("ANALISIS BILANGAN")
